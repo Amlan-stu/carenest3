@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareNest - Patient Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Care<span>Nest</span></h2>
+            </div>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">My Prescription</a>
+                <a href="#">My Appointments</a>
+                <a href="#">Health Alerts</a>
+                <a href="#">My Profile</a>
+            </nav>
+
+            <a href="index.html" class="logout">Log out</a>
+
+        </aside>
+
+
+        <!-- Main Dashboard -->
+        <main class="main-content">
+
+            <!-- Welcome Heading -->
+            <header class="welcome-header">
+                <div>
+                    <h1>WELCOME <span> <strong id="name"></strong></span></h1>
+                    <p>Your personal healthcare space.</p>
+                </div>
+
+                <div class="profile-icon">A</div>
+            </header>
+
+
+            <!-- Health Banner -->
+            <section class="health-banner">
+
+                <div>
+                    <h2>How are you feeling today?</h2>
+                    <p>Your health matters. Let CareNest help you.</p>
+
+                    <div class="banner-buttons">
+                        <button id="uploadPrescription">
+                            <a href="upload.html" id="upload">Upload Prescription</a>
+                        </button>
+
+                        <button class="outline-btn">
+                            Preview History
+                        </button>
+                    </div>
+                </div>
+
+                <div class="banner-icon">✚</div>
+
+            </section>
+
+
+            <!-- Feature Cards -->
+            <section class="feature-cards">
+
+                <a href="assistance.html" class="feature-card">
+                    <div class="card-icon">🤖</div>
+                    <h3>Chat with AI Assistant</h3>
+                    <p>Talk to your personal AI health assistant.</p>
+                    <span>Start Chat →</span>
+                </a>
+
+                <a href="find_doc.html" class="feature-card">
+                    <div class="card-icon">🩺</div>
+                    <h3>Find Nearby Doctors</h3>
+                    <p>Discover doctors and clinics near you.</p>
+                    <span>Find Doctors →</span>
+                </a>
+
+                <a href="#" class="feature-card">
+                    <div class="card-icon">📅</div>
+                    <h3>My Appointments</h3>
+                    <p>View and manage your appointments.</p>
+                    <span>View Appointments →</span>
+                </a>
+
+                <a href="#" class="feature-card">
+                    <div class="card-icon">💬</div>
+                    <h3>Conversation History</h3>
+                    <p>Continue or review previous conversations.</p>
+                    <span>View History →</span>
+                </a>
+
+            </section>
+
+
+            <!-- Test Reports -->
+            <section class="reports-section">
+
+                <div class="reports-heading">
+                    <div>
+                        <h2>Upload Your Test Reports</h2>
+                        <p>Keep your medical reports organised in one place.</p>
+                    </div>
+
+                    <div class="report-icon">📄</div>
+                </div>
+
+                <div class="upload-area">
+                    <div class="upload-symbol">↑</div>
+
+                    <h3>Upload your medical reports</h3>
+                    <p>Choose a PDF or image from your device.</p>
+
+                    <input type="file" id="reportFile"
+                           accept=".pdf,image/*" hidden>
+
+                    <button id="chooseReport">Choose File</button>
+
+                    <p id="fileName">No file selected</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

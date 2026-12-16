@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prescription Upload</title>
+    <link rel="stylesheet" href="upload.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+</head>
+<body>
+    
+    <div class="upload-container">
+
+        <!-- Header -->
+        <header class="upload-header">
+            <div>
+                <h2>Care<span>Nest</span></h2>
+                <p>Upload your Prescription</p>
+            </div>
+
+            <a href="dashboard.html">Back to Dashboard</a>
+        </header>
+
+        <main class="upload-area">
+        <h2>Upload Medical Documents</h2>
+        <div class="upload_type">
+            <div class="prescription">💊<br><h3>Presciption</h3><br><p>upload doctors prescription</p></div>
+            <div class="test_report">🧪<br><h3>Test Reports</h3><br><p>upload test report x-ray,blood etc</p></div>
+  </div>
+            <div class="select-file"><h2><i class="fa-solid fa-cloud-arrow-up" style="color: rgb(72, 59, 63);"></i><br>Upload Your Documents</h2><p>PDF, JPG or PNG (maximum 5 MB)</p><br>
+            <button id="choose-file">Choose File</button>
+            </div>
+        
+     </main>
+
+
+
+<section class="recent-section">
+
+    <h2>Recently Uploaded</h2>
+
+    <div class="uploaded-list">
+
+        <!-- Prescription -->
+        <div class="uploaded-item">
+            <i class="fa-regular fa-file-lines file-icon"></i>
+
+            <div class="file-details">
+                <h3>Prescription_Jan.pdf</h3>
+                <p>Sample document · PDF</p>
+            </div>
+
+            <div class="file-actions">
+                <button class="view-btn" title="View">
+                    <i class="fa-regular fa-eye"></i>
+                </button>
+
+                <button class="delete-btn" title="Delete">
+                    <i class="fa-regular fa-trash-can"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Test Report -->
+        <div class="uploaded-item">
+            <i class="fa-regular fa-image file-icon"></i>
+
+            <div class="file-details">
+                <h3>Blood_Report.jpg</h3>
+                <p>Sample document · JPG</p>
+            </div>
+
+            <div class="file-actions">
+                <button class="view-btn" title="View">
+                    <i class="fa-regular fa-eye"></i>
+                </button>
+
+                <button class="delete-btn" title="Delete">
+                    <i class="fa-regular fa-trash-can"></i>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="secure-text">
+        Your medical documents should be stored securely.
+    </p>
+
+</section>
+
+<script src="upload.js"></script>
+</body>
+</html>

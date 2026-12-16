@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareNest AI Assistant</title>
+    <link rel="stylesheet" href="assistance.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <!-- Header -->
+        <header class="chat-header">
+            <div>
+                <h2>Care<span>Nest</span></h2>
+                <p>Your AI Health Assistant</p>
+            </div>
+
+            <a href="dashboard.html">Back to Dashboard</a>
+        </header>
+
+
+        <!-- Chat Area -->
+        <main class="chat-area">
+
+            <div class="welcome">
+                <div class="ai-icon">✚</div>
+                <h1>Hello! How can I help you?</h1>
+                <p>Ask me general health and wellness questions.</p>
+            </div>
+
+            <!-- Messages will appear here -->
+            <div class="messages" id="messages"></div>
+
+            <!-- Suggested Questions -->
+            <div class="suggestions">
+                <button class="suggestion">How can I improve my sleep?</button>
+                <button class="suggestion">Tips for a healthy diet</button>
+                <button class="suggestion">Why is exercise important?</button>
+            </div>
+
+            <!-- Input Box -->
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask your health question..."
+                >
+                 <button id="mic">   <i class="fa-solid fa-microphone"></i></button>
+                <button id="sendBtn">➤</button>
+
+            </div>
+
+            <p class="disclaimer">
+                CareNest provides general health information, not medical diagnosis.
+                Consult a qualified doctor for medical advice.
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="assistance.js"></script>
+</body>
+</html>
